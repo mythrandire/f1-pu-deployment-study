@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore data files
+data/
+requests/
+review/
+
+# For now - ignore Agent files
+.claude/
+CLAUDE.md
